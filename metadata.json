@@ -1,0 +1,6 @@
+{
+  "name": "ATM Machine — C++ Console",
+  "description": "Interactive terminal running your exact compiled C++ ATM program (atm.cpp) with live source line tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
